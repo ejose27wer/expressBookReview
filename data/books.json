@@ -1,0 +1,16 @@
+[
+  {
+    "isbn": "1234567890",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "reviews": {
+      "alice": "Amazing book!"
+    }
+  },
+  {
+    "isbn": "9876543210",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "reviews": {}
+  }
+]
